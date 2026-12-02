@@ -1,11 +1,17 @@
 {
   "meta": {
     "version": "1.0.0",
-    "lastValidated": "2026-11-01",
-    "nextValidation": "2026-12-01",
+    "lastValidated": "2026-12-02",
+    "nextValidation": "2027-01-01",
     "validatedBy": "automated",
     "status": "warnings",
     "changelog": [
+      {
+        "date": "2026-12-02",
+        "changes": [
+          "Validierung mit 6 Warnung(en) – manuelle Prüfung empfohlen"
+        ]
+      },
       {
         "date": "2026-11-01",
         "changes": [
